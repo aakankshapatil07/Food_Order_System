@@ -1,0 +1,55 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+}
+
+<h1 style="text-align:center">CUSTOMER DASHBOARD</h1>
+<body>
+    <table class="table" style="text-align:center">
+        <tr>
+            <th>MANAGE</th>
+            <th>LIST REPORT</th>
+            <th>DYNAMIC REPORT</th>
+            <th>DATEWISE REPORT</th>
+        </tr>        
+        <tr>
+            <td><a asp-controller="Order_Master" asp-action="Index">Order Master</a></td>
+            <td><a asp-controller="ListReport" asp-action="Order_MasterListView">Order Master List</a></td>
+            <td><a asp-controller="DynamicReport" asp-action="CustomerwiseOrder_Master">Customer wise Order Master Dynamic Report</a></td>
+
+            <td><a asp-controller="DatewiseReport" asp-action="OrdermasterwiseDateView">Order Master Datewise Report</a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><a asp-controller="Order_detail" asp-action="Index">Order Detail</a></td>
+            <td><a asp-controller="ListReport" asp-action="Order_detailListView">Order Detail List</a></td>
+            <td><a asp-controller="DynamicReport" asp-action="Order_MasterwiseOrder_detail">Order wise Order Detail Dynamic Report</a></td>
+
+            <td><a asp-controller="DatewiseReport" asp-action="receiptwiseDateView">Receipt Datewise Report</a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><a asp-controller="Customer" asp-action="Index">Customer</a></td>
+            <td><a asp-controller="ListReport" asp-action="CustomerListView">Customer List</a></td>
+            <td><a asp-controller="DynamicReport" asp-action="Order_Masterwisereceipt">Order wise Receipt Dynamic Report</a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><a asp-controller="receipt" asp-action="Index">Receipt</a></td>
+            <td><a asp-controller="ListReport" asp-action="receiptListView">Receipt List</a></td>
+            <td><a asp-controller="DynamicReport" asp-action="Food_masterwiseOrder_detail">Food wise Order Detail Dynamic Report</a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><a class="btn custom-btn" asp-controller="Search" asp-action="SearchView">Search</a></td>
+            <td></td>
+
+            <td></td>
+
+            <td></td>
+
+            </tr>
+    </table>
+</body>

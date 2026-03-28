@@ -1,0 +1,66 @@
+﻿@model IEnumerable<FoodOrderSystemProject.Models.Order_detail>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Order_det_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Order_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.food_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.rate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.qty)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.amt)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Order_det_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Order_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.food_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.rate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.qty)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.amt)
+            </td>
+            <td>
+                    @Html.ActionLink("Edit", "Edit", new { id=item.Order_det_id  }) |
+                    @Html.ActionLink("Details", "Details", new { id=item.Order_det_id  }) |
+                    @Html.ActionLink("Delete", "Delete", new { id=item.Order_det_id })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

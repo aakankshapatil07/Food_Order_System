@@ -1,0 +1,1165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\customer\\customerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\customer\\customerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\dynamicreport\\food_masterwiseorder_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\dynamicreport\\food_masterwiseorder_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\datewisereport\\receiptwisedateview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\datewisereport\\receiptwisedateview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\datewisereport\\ordermasterwisedateview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\datewisereport\\ordermasterwisedateview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\listreport\\customerlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\listreport\\customerlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\listreport\\order_detaillistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\listreport\\order_detaillistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\listreport\\receiptlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\listreport\\receiptlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\listreport\\order_masterlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\listreport\\order_masterlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\listreport\\food_masterlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\listreport\\food_masterlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\listreport\\food_catlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\listreport\\food_catlistview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\food_cat\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\food_cat\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\customer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\customer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\search\\invoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\search\\invoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\customerlogin\\customerloginview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\customerlogin\\customerloginview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\customerlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\customerlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\food_catrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\food_catrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\food_catcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\food_catcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\receiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\receiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\food_cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\food_cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\admin\\adminloginview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\admin\\adminloginview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\admin\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\admin\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\wwwroot\\burgerking-main\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\wwwroot\\burgerking-main\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\wwwroot\\burgerking-main\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\wwwroot\\burgerking-main\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\order_mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\order_mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\order_detailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\order_detailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\food_mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\food_mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\dynamicreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\dynamicreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\controllers\\datewisereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\controllers\\datewisereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\order_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\order_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\order_master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\order_master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\order_detailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\order_detailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\order_detail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\order_detail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\ireceiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\ireceiptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\iorder_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\iorder_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\iorder_detailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\iorder_detailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\ifood_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\ifood_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\ifood_catrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\ifood_catrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\food_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\food_masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\food_master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\food_master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\search\\viewcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\search\\viewcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\search\\searchview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\search\\searchview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\search\\searchbyfood_cat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\search\\searchbyfood_cat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\search\\infodisplaybyfood_master.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\search\\infodisplaybyfood_master.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\receipt\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\receipt\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\receipt\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\receipt\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\dynamicreport\\order_masterwisereceipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\dynamicreport\\order_masterwisereceipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\dynamicreport\\order_masterwiseorder_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\dynamicreport\\order_masterwiseorder_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\customer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\customer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|d:\\foodordersystemprojectupdated\\foodordersystemproject (2)\\foodordersystemproject\\foodordersystemproject\\views\\customer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{077E21CD-2D71-498A-B824-A7162884CD4A}|FoodOrderSystemProject\\FoodOrderSystemProject.csproj|solutionrelative:foodordersystemproject\\views\\customer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery4.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery4.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/DESKTOP_3CDLB9B_SQLEXPRESS/FoodOrderSystemDB/True/SqlTable/dbo.Customer.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Food_masterwiseOrder_detail.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DynamicReport\\Food_masterwiseOrder_detail.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\DynamicReport\\Food_masterwiseOrder_detail.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DynamicReport\\Food_masterwiseOrder_detail.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\DynamicReport\\Food_masterwiseOrder_detail.cshtml",
+              "ViewState": "AgIAAAcAAAAAAgAAAAAhwBIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:21.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order_MasterListView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Order_MasterListView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\ListReport\\Order_MasterListView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Order_MasterListView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\ListReport\\Order_MasterListView.cshtml",
+              "ViewState": "AgIAAAUAAAAAaGZmZmYUwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:49.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerDashboard.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\CustomerDashboard.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Customer\\CustomerDashboard.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\CustomerDashboard.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Customer\\CustomerDashboard.cshtml",
+              "ViewState": "AgIAAAoAAABAOTMzMzMrwBMAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-07T07:37:49.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Admin\\AdminDashboard.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Admin\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAAUAAAAAOTMzMzMLwBIAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-07T07:36:34.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdermasterwiseDateView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DatewiseReport\\OrdermasterwiseDateView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\DatewiseReport\\OrdermasterwiseDateView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DatewiseReport\\OrdermasterwiseDateView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\DatewiseReport\\OrdermasterwiseDateView.cshtml",
+              "ViewState": "AgIAAAEAAAAAOjMzMzP7vxQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-07T09:46:53.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "receiptwiseDateView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DatewiseReport\\receiptwiseDateView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\DatewiseReport\\receiptwiseDateView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DatewiseReport\\receiptwiseDateView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\DatewiseReport\\receiptwiseDateView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-07T09:47:44.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order_detailListView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Order_detailListView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\ListReport\\Order_detailListView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Order_detailListView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\ListReport\\Order_detailListView.cshtml",
+              "ViewState": "AgIAAAcAAAAANTMzMzMrwBgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:46.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "receiptListView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\receiptListView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\ListReport\\receiptListView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\receiptListView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\ListReport\\receiptListView.cshtml",
+              "ViewState": "AgIAAAsAAACAMDMzMzMLwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:13:05.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerListView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\CustomerListView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\ListReport\\CustomerListView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\CustomerListView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\ListReport\\CustomerListView.cshtml",
+              "ViewState": "AgIAAAwAAACAZGZmZmYkwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:38.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Food_masterListView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Food_masterListView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\ListReport\\Food_masterListView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Food_masterListView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\ListReport\\Food_masterListView.cshtml",
+              "ViewState": "AgIAAAAAAAAANDMzMzMbwBIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:44.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Food_catListView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Food_catListView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\ListReport\\Food_catListView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\ListReport\\Food_catListView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\ListReport\\Food_catListView.cshtml",
+              "ViewState": "AgIAAAMAAACgMjMzMzMrwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:41.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Food_cat\\Create.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Food_cat\\Create.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Food_cat\\Create.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Food_cat\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-07T07:53:39.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Create.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Customer\\Create.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Create.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Customer\\Create.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAABovQAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:11:33.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABsAAAAAEAAAAAAewBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T07:34:50.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerLoginController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\CustomerLoginController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\CustomerLoginController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\CustomerLoginController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\CustomerLoginController.cs",
+              "ViewState": "AgIAABEAAAAAMzMzMzMhwBoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:15.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Invoice.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\Invoice.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Search\\Invoice.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\Invoice.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Search\\Invoice.cshtml",
+              "ViewState": "AgIAAA4AAAAANzMzMzMrwCIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-07T09:36:04.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerLoginView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\CustomerLogin\\CustomerLoginView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\CustomerLogin\\CustomerLoginView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\CustomerLogin\\CustomerLoginView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\CustomerLogin\\CustomerLoginView.cshtml",
+              "ViewState": "AgIAABAAAAAAMzMzMzMfwCAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T13:43:35.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:10.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Program.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Program.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Program.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T08:09:30.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\CustomerRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\CustomerRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:09:33.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Food_catController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Food_catController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\Food_catController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Food_catController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\Food_catController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:30.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Food_catRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_catRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Food_catRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_catRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Food_catRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:09:49.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "receiptRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\receiptRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\receiptRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\receiptRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\receiptRepository.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAiwA0AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T08:51:28.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "contact.html",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\contact.html",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\wwwroot\\burgerking-main\\contact.html",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\contact.html",
+              "RelativeToolTip": "FoodOrderSystemProject\\wwwroot\\burgerking-main\\contact.html",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAAAJ8AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-01-06T13:12:19.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAAABUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T13:10:53.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomePage.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Admin\\HomePage.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Admin\\HomePage.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Admin\\HomePage.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Admin\\HomePage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T13:10:38.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminLoginView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Admin\\AdminLoginView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Admin\\AdminLoginView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Admin\\AdminLoginView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Admin\\AdminLoginView.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAABwAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T13:28:49.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Food_cat.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_cat.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Food_cat.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_cat.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Food_cat.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:09:47.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\index.html",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\wwwroot\\burgerking-main\\index.html",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\index.html",
+              "RelativeToolTip": "FoodOrderSystemProject\\wwwroot\\burgerking-main\\index.html",
+              "ViewState": "AQIAADoAAAAAAAAAAAAAADsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-01-06T13:16:54.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Order_MasterController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Order_MasterController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\Order_MasterController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Order_MasterController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\Order_MasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:06:02.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Order_detailController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Order_detailController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\Order_detailController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Order_detailController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\Order_detailController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:55.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:45.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Food_masterController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Food_masterController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\Food_masterController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\Food_masterController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\Food_masterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:38.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DynamicReportController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\DynamicReportController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\DynamicReportController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\DynamicReportController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\DynamicReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:22.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DatewiseReportController.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\DatewiseReportController.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Controllers\\DatewiseReportController.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Controllers\\DatewiseReportController.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Controllers\\DatewiseReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:05:18.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "receipt.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\receipt.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\receipt.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\receipt.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\receipt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:52.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Order_MasterRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_MasterRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Order_MasterRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_MasterRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Order_MasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:27.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Order_Master.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_Master.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Order_Master.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_Master.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Order_Master.cs",
+              "ViewState": "AgIAABoAAAAAAQAAAAAewCUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:23.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Order_detailRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_detailRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Order_detailRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_detailRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Order_detailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:17.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Order_detail.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_detail.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Order_detail.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Order_detail.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Order_detail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:14.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IreceiptRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IreceiptRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\IreceiptRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IreceiptRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\IreceiptRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:12.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IOrder_MasterRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IOrder_MasterRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\IOrder_MasterRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IOrder_MasterRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\IOrder_MasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:10.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IOrder_detailRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IOrder_detailRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\IOrder_detailRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IOrder_detailRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\IOrder_detailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:09.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IFood_masterRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IFood_masterRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\IFood_masterRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IFood_masterRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\IFood_masterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:07.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IFood_catRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IFood_catRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\IFood_catRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\IFood_catRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\IFood_catRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:05.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\ICustomerRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\ICustomerRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:10:02.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Food_masterRepository.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_masterRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Food_masterRepository.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_masterRepository.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Food_masterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T08:47:29.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Food_master.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_master.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\Food_master.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\Food_master.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\Food_master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:09:54.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "FoodOrderSystemProject\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T09:09:41.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Viewcart.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\Viewcart.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Search\\Viewcart.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\Viewcart.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Search\\Viewcart.cshtml",
+              "ViewState": "AgIAADoAAAAARDMzMzP7v0cAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:15:56.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:16:58.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:17:00.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\appsettings.json",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\appsettings.json",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\appsettings.json",
+              "RelativeToolTip": "FoodOrderSystemProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-06T09:17:05.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "SearchbyFood_cat.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\SearchbyFood_cat.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Search\\SearchbyFood_cat.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\SearchbyFood_cat.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Search\\SearchbyFood_cat.cshtml",
+              "ViewState": "AgIAAEIAAAAAzczMzMwnwFsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:14:34.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\receipt\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\receipt\\Edit.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\receipt\\Edit.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\receipt\\Edit.cshtml",
+              "ViewState": "AgIAACcAAAAANTMzMzMbwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:13:25.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\receipt\\Create.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\receipt\\Create.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\receipt\\Create.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\receipt\\Create.cshtml",
+              "ViewState": "AgIAACYAAAAAZ2ZmZmYkwAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:13:13.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SearchView.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\SearchView.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Search\\SearchView.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\SearchView.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Search\\SearchView.cshtml",
+              "ViewState": "AgIAABEAAAAAODMzMzP7vycAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-02T08:12:50.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "InfodisplaybyFood_master.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\InfodisplaybyFood_master.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Search\\InfodisplaybyFood_master.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Search\\InfodisplaybyFood_master.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Search\\InfodisplaybyFood_master.cshtml",
+              "ViewState": "AgIAAD0AAAAAOjMzMzMLwEMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-03T07:15:20.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Order_Masterwisereceipt.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DynamicReport\\Order_Masterwisereceipt.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\DynamicReport\\Order_Masterwisereceipt.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DynamicReport\\Order_Masterwisereceipt.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\DynamicReport\\Order_Masterwisereceipt.cshtml",
+              "ViewState": "AgIAADQAAAAAMjMzMzMbwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:27.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Order_MasterwiseOrder_detail.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DynamicReport\\Order_MasterwiseOrder_detail.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\DynamicReport\\Order_MasterwiseOrder_detail.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\DynamicReport\\Order_MasterwiseOrder_detail.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\DynamicReport\\Order_MasterwiseOrder_detail.cshtml",
+              "ViewState": "AgIAADUAAAAAaGZmZmYUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:12:24.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAABYvQAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:11:45.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Customer\\Edit.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Edit.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Customer\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:11:41.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FoodOrderSystemProject\\Views\\Customer\\Delete.cshtml",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\FoodOrderSystemProject\\Views\\Customer\\Delete.cshtml",
+              "RelativeToolTip": "FoodOrderSystemProject\\Views\\Customer\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T09:11:39.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "SQLQuery4.sql",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery4.sql",
+              "RelativeDocumentMoniker": "SQLQuery4.sql",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery4.sql",
+              "RelativeToolTip": "SQLQuery4.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-01-06T08:05:36.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "SQLQuery3.sql",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery3.sql",
+              "RelativeDocumentMoniker": "SQLQuery3.sql",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery3.sql",
+              "RelativeToolTip": "SQLQuery3.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-01-02T08:50:42.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "dbo.Customer.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/DESKTOP_3CDLB9B_SQLEXPRESS/FoodOrderSystemDB/True/SqlTable/dbo.Customer.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/DESKTOP_3CDLB9B_SQLEXPRESS/FoodOrderSystemDB/True/SqlTable/dbo.Customer.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-01-02T08:25:12.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery2.sql",
+              "RelativeDocumentMoniker": "SQLQuery2.sql",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery2.sql",
+              "RelativeToolTip": "SQLQuery2.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-01-02T07:03:53.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "D:\\FoodOrderSystemProjectupdated\\FoodOrderSystemProject (2)\\FoodOrderSystemProject\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-12-31T09:07:52.027Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+﻿@model IEnumerable<FoodOrderSystemProject.Models.Food_master>
+
+<h1>Food List</h1>
+
+<div class="food-list">
+    @foreach (var food in Model)
+    {
+        <div class="food-item">
+            <a href="@Url.Action("InfodisplaybyFood_master", "Search", new { id = food.food_id })">
+                @if (!string.IsNullOrEmpty(food.photo))
+                {
+                    <img src="@Url.Content("~/Uploads/" + food.photo)" alt="@food.food_nm" style="width: 100px; height: 100px;" />
+                }
+                else
+                {
+                    <img src="~/Uploads/" alt="No Photo Available" style="width: 100px; height: 100px;" />
+                }
+            </a>
+            <p>@food.food_nm</p>
+        </div>
+    }
+</div>
+
+<style>
+    .food-list {
+        display: flex;
+        flex-wrap: wrap; 
+        gap: 10px; 
+        justify-content: flex-start; 
+    }
+
+    .food-item {
+        flex: 0 0 18%; 
+        text-align: center;
+        box-sizing: border-box; 
+    }
+
+        .food-item img {
+            width: 100%; 
+            height: auto; 
+        }
+</style>
+

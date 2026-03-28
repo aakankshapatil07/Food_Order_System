@@ -1,0 +1,49 @@
+﻿@using Microsoft.Data.SqlClient
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+}
+
+@{
+    SqlDataReader dr;
+    if (ViewData["dr"] != null)
+    {
+        dr = (SqlDataReader)ViewData["dr"];
+        <table class="table">
+            <tr>
+
+                <th>Customer ID</th>
+                <th>Customer First Name</th>
+                <th>Customer Last Name</th>
+                <th>Customer Shipping Address</th>
+                <th>Customer Billing Address </th>
+                <th>Customer City </th>
+                <th>Customer Pincode</th>
+                <th>Customer Mobile</th>
+                <th>Customer Email</th>
+                <th>Customer Password</th>
+            </tr>
+
+            @{
+                while (dr.Read())
+                {
+                    <tr>
+                        <td>@dr[0] </td>
+                        <td>@dr[1] </td>
+                        <td>@dr[2] </td>
+                        <td>@dr[3] </td>
+                        <td>@dr[4] </td>
+                        <td>@dr[5] </td>
+                        <td>@dr[6] </td>
+                        <td>@dr[7] </td>
+                        <td>@dr[8] </td>
+                        <td>@dr[9] </td>
+                    </tr>
+                }
+            }
+        </table>
+    }
+}
+

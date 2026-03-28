@@ -1,0 +1,80 @@
+﻿@model IEnumerable<FoodOrderSystemProject.Models.Food_master>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.food_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cat_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.food_nm)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.food_type)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.rate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.qty)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ingredients)
+            </th>
+            <th>
+            @*    @Html.DisplayNameFor(model => model.photo)*@
+            Photo
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.food_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cat_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.food_nm)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.food_type)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.rate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.qty)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ingredients)
+            </td>
+                <td>
+                    @item.photo <br />
+                    <img src="@Url.Content("~/Uploads/" + item.photo)" alt="@item.food_nm" style="width: 100px; height: auto;" />
+                </td>
+            <td>
+                    @Html.ActionLink("Edit", "Edit", new { id = item.food_id }) |
+                    @Html.ActionLink("Details", "Details", new { id = item.food_id }) |
+                    @Html.ActionLink("Delete", "Delete", new { id = item.food_id })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,267 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FoodOrderSystemProject
+build_property.RootNamespace = FoodOrderSystemProject
+build_property.ProjectDir = E:\FoodOrderSystemProject[1]\FoodOrderSystemProject\FoodOrderSystemProject\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = E:\FoodOrderSystemProject[1]\FoodOrderSystemProject\FoodOrderSystemProject
+build_property._RazorSourceGeneratorDebug = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Admin/AdminDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5EYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Admin/AdminLoginView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5Mb2dpblZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Admin/HomePage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSG9tZVBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/CustomerLogin/CustomerLoginView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJMb2dpblxDdXN0b21lckxvZ2luVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Customer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Customer/CustomerDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcQ3VzdG9tZXJEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Customer/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Customer/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Customer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Customer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DatewiseReport/OrdermasterwiseDateView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGF0ZXdpc2VSZXBvcnRcT3JkZXJtYXN0ZXJ3aXNlRGF0ZVZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DatewiseReport/receiptwiseDateView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGF0ZXdpc2VSZXBvcnRccmVjZWlwdHdpc2VEYXRlVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DynamicReport/CustomerwiseOrder_Master.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRHluYW1pY1JlcG9ydFxDdXN0b21lcndpc2VPcmRlcl9NYXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DynamicReport/Food_catwiseFood_master.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRHluYW1pY1JlcG9ydFxGb29kX2NhdHdpc2VGb29kX21hc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DynamicReport/Food_masterwiseOrder_detail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRHluYW1pY1JlcG9ydFxGb29kX21hc3Rlcndpc2VPcmRlcl9kZXRhaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DynamicReport/Order_MasterwiseOrder_detail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRHluYW1pY1JlcG9ydFxPcmRlcl9NYXN0ZXJ3aXNlT3JkZXJfZGV0YWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/DynamicReport/Order_Masterwisereceipt.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRHluYW1pY1JlcG9ydFxPcmRlcl9NYXN0ZXJ3aXNlcmVjZWlwdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_cat/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9jYXRcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_cat/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9jYXRcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_cat/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9jYXRcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_cat/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9jYXRcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_cat/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9jYXRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_master/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9tYXN0ZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_master/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9tYXN0ZXJcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_master/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9tYXN0ZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_master/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9tYXN0ZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Food_master/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9vZF9tYXN0ZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/ListReport/CustomerListView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdFJlcG9ydFxDdXN0b21lckxpc3RWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/ListReport/Food_catListView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdFJlcG9ydFxGb29kX2NhdExpc3RWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/ListReport/Food_masterListView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdFJlcG9ydFxGb29kX21hc3Rlckxpc3RWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/ListReport/Order_detailListView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdFJlcG9ydFxPcmRlcl9kZXRhaWxMaXN0Vmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/ListReport/Order_MasterListView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdFJlcG9ydFxPcmRlcl9NYXN0ZXJMaXN0Vmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/ListReport/receiptListView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlzdFJlcG9ydFxyZWNlaXB0TGlzdFZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_detail/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfZGV0YWlsXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_detail/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfZGV0YWlsXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_detail/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfZGV0YWlsXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_detail/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfZGV0YWlsXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_detail/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfZGV0YWlsXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_Master/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfTWFzdGVyXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_Master/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfTWFzdGVyXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_Master/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfTWFzdGVyXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_Master/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfTWFzdGVyXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Order_Master/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJfTWFzdGVyXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/receipt/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NccmVjZWlwdFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/receipt/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NccmVjZWlwdFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/receipt/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NccmVjZWlwdFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/receipt/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NccmVjZWlwdFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/receipt/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NccmVjZWlwdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Search/InfodisplaybyFood_master.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXEluZm9kaXNwbGF5YnlGb29kX21hc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Search/Invoice.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXEludm9pY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Search/SearchbyFood_cat.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXFNlYXJjaGJ5Rm9vZF9jYXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Search/SearchView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXFNlYXJjaFZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Search/Viewcart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXFZpZXdjYXJ0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/FoodOrderSystemProject\[1\]/FoodOrderSystemProject/FoodOrderSystemProject/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-obh965wqg4

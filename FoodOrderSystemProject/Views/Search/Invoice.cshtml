@@ -1,0 +1,237 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@using Microsoft.Data.SqlClient;
+@using System.Data.SqlClient
+@{
+    Layout = "_Layout";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+        const dateElement = document.getElementById("current-date");
+        const currentDate = new Date();
+        const formattedDate = currentDate.toLocaleDateString("en-US", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        });
+        dateElement.textContent = formattedDate;
+        });
+    </script>
+</head>
+<body>
+    <div class="invoice-container">
+        <header class="invoice-header">
+            <div class="header-left">
+                <h1>Café King</h1>
+                <p>
+                    123 Reston Park,<br>
+                    Baltimore MD 12345<br>
+                    800.888.8989<br>
+                    www.jojocafemd.com
+                </p>
+            </div>
+            <div class="header-right">
+                <img src="~/Uploads/coffee2.jpg" alt="Coffee2" class="header-image">
+            </div>
+        </header>
+        <div class="invoice-info">
+            <div class="invoice-number invoice-number-left">
+                <h2>Invoice #21</h2>
+                <p id="current-date"></p>
+            </div>
+        </div>  
+         
+        <b>Customer name:@ViewData["nm"]</b>
+        <main>
+            <table class="invoice-table">
+                <thead>
+                    <tr>
+                        <th>Description</th>                        
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                   @{
+                      SqlDataReader xy = null;
+                      xy =ViewData["data"] as SqlDataReader;
+                      if(xy!=null)
+                      {
+                   
+                        while (xy.Read())
+                        {
+                            <tr>
+                            
+                                <td>@xy[8]</td> 
+                                <td>@xy[9]</td>
+                                <td>@xy[10]</td>
+                                <td>@xy[11]</td>
+                            </tr>
+                        }
+                           
+                      }
+                      }  
+                </tbody>
+            </table>
+            <p>Total:@ViewData["tot"]</p>
+        </main>
+        <footer>
+            <div class="payment-method">
+                <h3>Payment Method</h3>
+                <p>
+                    Credit Card: 4142 5432 5432 5432<br>
+                    PayPal: payments@jojocafe.com
+                </p>
+            </div>
+            <div class="thank-you">
+                <p>Thank You!</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #5a4634;
+        background: white
+    }
+
+    .invoice-header {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 2px solid #e1d6cb;
+        padding-bottom: 10px;
+    }
+
+    .header-left {
+        width: 60%;
+    }
+
+    .header-left h1 {
+        font-size: 48px;
+        font-family: "Georgia", serif;
+        color: rgb(104, 51, 8);
+        margin: 0;
+    }
+
+    .header-left p {
+        font-size: 18px;
+        line-height: 1.5;
+        font-family: 'Pacifico', cursive;
+        margin: 5px 0;
+    }
+
+
+    .header-right {
+        width: 35%;
+        text-align: right;
+    }
+
+    .header-image {
+        width: 100%;
+        height: 100%;
+        border-radius: 5px;
+    }
+
+
+    .invoice-container {
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 20px;
+        border: 20px solid rgb(61, 32, 9);
+        background-color: rgb(255, 238, 223);
+    }
+
+    .invoice-info {
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .invoice-info h2 {
+        font-size: 20px;
+        color: #b2713e;
+        margin: 0;
+    }
+
+    .invoice-info p {
+        margin: 5px 0;
+        color: #5a4634;
+    }
+
+    .invoice-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+    }
+
+    .invoice-table th, .invoice-table td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+
+
+    .invoice-table th {
+        background-color: #b2713e; 
+        color: white; 
+        text-transform: uppercase; 
+        font-weight: bold;
+    }
+
+
+    .total-label {
+        text-align: right;
+        font-weight: bold;
+    }
+
+    .total-amount {
+        font-weight: bold;
+        color: #b2713e;
+    }
+
+    .payment-method {
+        margin-top: 20px;
+        font-size: 14px;
+        border-top: 2px solid #e1d6cb;
+        padding-top: 10px;
+    }
+
+    .payment-method h3 {
+        margin: 0;
+        color: #b2713e;
+    }
+
+    .payment-method p {
+        margin: 5px 0;
+    }
+
+    .thank-you {
+        text-align: right;
+        margin-top: 20px;
+        font-size: 18px;
+        color: #b2713e;
+        font-weight: bold;
+    }
+
+    .invoice-number-left {
+        text-align: left;
+        margin-left: 0; 
+        padding-left: 10px; 
+    }
+
+</style>

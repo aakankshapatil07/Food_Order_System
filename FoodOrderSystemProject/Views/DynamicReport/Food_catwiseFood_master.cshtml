@@ -1,0 +1,75 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+}
+<form method="post">
+    <label><h1>Food Category wise Food Master Report</h1></label><br />
+
+    <select name="cat_id">
+        @{
+            if (ViewData["fclist"] != null)
+            {
+                List<Food_cat> l1 = ViewData["fclist"] as List<Food_cat>;
+                foreach (Food_cat fc in l1)
+                {
+                    <option value=@fc.cat_id>
+                        @fc.cat_nm
+                    </option>
+                }
+            }
+        }
+
+    </select>
+
+
+    <input class="btn btn-dark" name="btn" type="submit" value="Show" />
+    <br />
+    <h1>@ViewData["msg"]</h1>
+
+</form>
+
+@{
+    List<dynamic> dlist = null;
+    dlist = (List<dynamic>)ViewData["fmlist"];
+    if (dlist != null)
+    {
+        <table class="table">
+
+            <tr>
+                <th>Food ID</th>
+                <th>Category ID</th>
+                <th>Food Name</th>
+                <th>Food Type</th>
+                <th>Rate</th>
+                <th>Quantity</th>
+                <th>Ingredients</th>
+                <th>Photo</th>
+            </tr>
+            @{
+                foreach (var x in dlist)
+                {
+                    <tr>
+                        <td>@x.food_id</td>
+                        <td>@x.cat_nm</td>
+                        <td>@x.food_nm</td>
+                        <td>@x.food_type</td>
+                        <td>@x.rate</td>
+                        <td>@x.qty</td>
+                        <td>@x.ingredients</td>
+                        <td>@x.photo</td>
+
+                    </tr>
+                }
+
+            }
+
+
+        </table>
+    }
+}
+
+
+
+

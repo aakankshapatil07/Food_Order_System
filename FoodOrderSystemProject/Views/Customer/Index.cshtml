@@ -1,0 +1,90 @@
+﻿@model IEnumerable<FoodOrderSystemProject.Models.Customer>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_fnm)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_lnm)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_shipping_addr)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_billing_addr)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_city)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_pincode)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_mobile)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_email)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cust_pass)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_fnm)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_lnm)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_shipping_addr)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_billing_addr)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_city)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_pincode)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_mobile)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_email)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cust_pass)
+            </td>
+            <td>
+                    @Html.ActionLink("Edit", "Edit", new { id = item.cust_id }) |
+                    @Html.ActionLink("Details", "Details", new { id = item.cust_id }) |
+                    @Html.ActionLink("Delete", "Delete", new { id = item.cust_id })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

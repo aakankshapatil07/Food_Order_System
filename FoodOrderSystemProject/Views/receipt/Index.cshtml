@@ -1,0 +1,54 @@
+﻿@model IEnumerable<FoodOrderSystemProject.Models.receipt>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.rec_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Order_id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.rec_date)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.cart_amt)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.rec_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Order_id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.rec_date)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cart_amt)
+            </td>
+            <td>
+                    @Html.ActionLink("Edit", "Edit", new {  id=item.rec_id  }) |
+                    @Html.ActionLink("Details", "Details", new {  id=item.rec_id  }) |
+                    @Html.ActionLink("Delete", "Delete", new {  id=item.rec_id })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

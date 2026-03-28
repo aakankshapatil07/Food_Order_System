@@ -1,0 +1,653 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FoodOrderSystemProject.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FoodOrderSystemProject.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\aaloparatha.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\aaloparatha.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\burger.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\burger.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\chickencrispy.jpeg",
+      "PackagePath": "staticwebassets\\Uploads\\chickencrispy.jpeg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\chickenhyderabadibiryani.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\chickenhyderabadibiryani.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\chickenperiperishawarma.webp",
+      "PackagePath": "staticwebassets\\Uploads\\chickenperiperishawarma.webp"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\coffee.webp",
+      "PackagePath": "staticwebassets\\Uploads\\coffee.webp"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\coffee2.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\coffee2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\cornandcheeseburger.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\cornandcheeseburger.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\fivecheesepizza.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\fivecheesepizza.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\gulabjamun.webp",
+      "PackagePath": "staticwebassets\\Uploads\\gulabjamun.webp"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\limesoda.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\limesoda.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\paneertikkabiryani.webp",
+      "PackagePath": "staticwebassets\\Uploads\\paneertikkabiryani.webp"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\panjabivegthali.webp",
+      "PackagePath": "staticwebassets\\Uploads\\panjabivegthali.webp"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\pizza.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\pizza.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\Uploads\\tea.webp",
+      "PackagePath": "staticwebassets\\Uploads\\tea.webp"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\burgerking-main\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\READ-ME.txt",
+      "PackagePath": "staticwebassets\\burgerking-main\\READ-ME.txt"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\about.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\about.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\blog.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\blog.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\booking.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\booking.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\contact.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\contact.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\css\\style.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\css\\style.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\feature.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\feature.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\food-website-template.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\food-website-template.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\about.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\about.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\blog-1.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\blog-1.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\blog-2.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\blog-2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\blog-3.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\blog-3.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\blog-4.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\blog-4.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\carousel-1.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\carousel-1.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\carousel-2.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\carousel-2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\carousel-3.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\carousel-3.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\feature-1.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\feature-1.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\feature-2.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\feature-2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\feature-3.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\feature-3.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\feature-4.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\feature-4.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\menu-beverage-img.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\menu-beverage-img.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\menu-beverage.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\menu-beverage.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\menu-burger-img.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\menu-burger-img.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\menu-burger.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\menu-burger.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\menu-snack-img.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\menu-snack-img.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\menu-snack.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\menu-snack.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\page-header.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\page-header.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\post-1.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\post-1.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\post-2.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\post-2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\post-3.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\post-3.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\post-4.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\post-4.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\post-5.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\post-5.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\single.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\single.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\team-1.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\team-1.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\team-2.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\team-2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\team-3.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\team-3.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\team-4.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\team-4.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\testimonial-1.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\testimonial-1.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\testimonial-2.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\testimonial-2.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\testimonial-3.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\testimonial-3.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\testimonial-4.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\testimonial-4.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\img\\user.jpg",
+      "PackagePath": "staticwebassets\\burgerking-main\\img\\user.jpg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\index.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\index.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\js\\main.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\js\\main.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\animate\\animate.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\animate\\animate.min.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\animate\\animate.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\easing\\easing.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\easing\\easing.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\easing\\easing.min.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\easing\\easing.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\backup.txt",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\backup.txt"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\Flaticon.eot",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\Flaticon.eot"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\Flaticon.svg",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\Flaticon.svg"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\Flaticon.ttf",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\Flaticon.ttf"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\Flaticon.woff",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\Flaticon.woff"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\Flaticon.woff2",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\Flaticon.woff2"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\_flaticon.scss",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\_flaticon.scss"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\flaticon.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\flaticon.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\font\\flaticon.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\font\\flaticon.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\flaticon\\license\\license.pdf",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\flaticon\\license\\license.pdf"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\LICENSE",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\ajax-loader.gif"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.carousel.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.carousel.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.carousel.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.default.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.default.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.default.min.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.default.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.green.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.green.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.green.min.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.theme.green.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\assets\\owl.video.play.png",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\assets\\owl.video.play.png"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\owl.carousel.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\owl.carousel.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\owlcarousel\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\owlcarousel\\owl.carousel.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.min.css",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\tempusdominus\\js\\moment-timezone.min.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\tempusdominus\\js\\moment-timezone.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\tempusdominus\\js\\moment.min.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\tempusdominus\\js\\moment.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.min.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\mail\\contact.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\mail\\contact.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\mail\\contact.php",
+      "PackagePath": "staticwebassets\\burgerking-main\\mail\\contact.php"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\mail\\jqBootstrapValidation.min.js",
+      "PackagePath": "staticwebassets\\burgerking-main\\mail\\jqBootstrapValidation.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\menu.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\menu.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\single.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\single.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\burgerking-main\\team.html",
+      "PackagePath": "staticwebassets\\burgerking-main\\team.html"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "E:\\FoodOrderSystemProject[1]\\FoodOrderSystemProject\\FoodOrderSystemProject\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FoodOrderSystemProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FoodOrderSystemProject.props",
+      "PackagePath": "build\\FoodOrderSystemProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FoodOrderSystemProject.props",
+      "PackagePath": "buildMultiTargeting\\FoodOrderSystemProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FoodOrderSystemProject.props",
+      "PackagePath": "buildTransitive\\FoodOrderSystemProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

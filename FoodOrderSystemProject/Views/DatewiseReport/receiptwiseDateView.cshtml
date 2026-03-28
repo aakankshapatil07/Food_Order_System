@@ -1,0 +1,53 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "receiptwiseDateView";
+}
+
+<body>
+    <form method="post">
+        <h1>Receipt wise Date Report</h1>
+
+        <lable><b>From Date</b></lable>
+        <input type="date" name="d1" class="form-control"/>
+        <br /><br />
+
+        <lable><b>To Date</b></lable>
+        <input type="date" name="d2" class="form-control" />
+        <br /><br />
+        <input type="submit" value="SHOW" class="btn-success"/>
+    </form>
+
+    @{
+        List<dynamic> dlist = null;
+        dlist = (List<dynamic>)ViewData["data"];
+        if (dlist != null)
+        {     
+            <table class="table">
+                <tr>
+                    <th>Receipt ID</th>
+                    <th>Order ID</th>
+                    <th>Receipt Date</th>
+                    <th>Cart Amount</th>
+                    
+                </tr>
+                @{
+                    foreach (var x in dlist)
+                    {
+                        <tr>
+                            <td>@x.rec_id</td>
+                            <td>@x.cust_id</td>
+                            <td>@x.rec_date</td>
+                            <td>@x.cart_amt</td>
+                           
+                        </tr>
+                    }
+                }
+            </table>
+        }
+    }
+</body>
+
+

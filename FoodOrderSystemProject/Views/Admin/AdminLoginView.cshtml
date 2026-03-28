@@ -1,0 +1,35 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "AdminLoginView";
+}
+<style>
+   
+</style>
+
+<body>
+    <br /><br /><br /><br />
+    <div class="row contact-form" style="margin-left:300px">
+    <div class="col-md-6">
+
+        <form method="post">
+            <h1>Admin Login</h1>
+            <div class="control-group">
+            <lable><b>User Name</b></lable>
+            <input type="text" name="t1"  class="form-control"/></div>
+          
+            <div class="control-group">
+            <lable><b>Password</b></lable>
+                    <input type="text" name="t2" class="form-control" />
+            </div>
+            <div class="control-group" style="margin-left:150px">
+            <h1>@ViewData["data"]</h1>
+                    <input type="submit" value="LOGIN" class="btn custom-btn" />
+            </div>
+        </form>
+    </div>
+    </div>
+   
+</body>

@@ -1,0 +1,82 @@
+﻿@model FoodOrderSystemProject.Models.Order_detail
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Order_detail</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Order_det_id" class="control-label"></label>
+                <input asp-for="Order_det_id" class="form-control" />
+                <span asp-validation-for="Order_det_id" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Order_id" class="control-label"></label>
+                <select asp-for="Order_id" class="form-control">
+                    @{
+                        if (ViewData["l"] != null)
+                        {
+                            List<Order_Master> l = ViewData["l"] as List<Order_Master>;
+                            foreach (Order_Master om in l)
+                            {
+                                <option value=@om.Order_id>
+                                    @om.cust_id
+                                </option>
+                            }
+                        }
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="food_id" class="control-label"></label>
+                <select asp-for="food_id" class="form-control">
+                    @{
+                        if (ViewData["l1"] != null)
+                        {
+                            List<Food_master> l1 = ViewData["l1"] as List<Food_master>;
+                            foreach (Food_master fm in l1)
+                            {
+                                <option value=@fm.food_id>
+                                    @fm.cat_id
+                                </option>
+                            }
+                        }
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="rate" class="control-label"></label>
+                <input asp-for="rate" class="form-control" />
+                <span asp-validation-for="rate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="qty" class="control-label"></label>
+                <input asp-for="qty" class="form-control" />
+                <span asp-validation-for="qty" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="amt" class="control-label"></label>
+                <input asp-for="amt" class="form-control" />
+                <span asp-validation-for="amt" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

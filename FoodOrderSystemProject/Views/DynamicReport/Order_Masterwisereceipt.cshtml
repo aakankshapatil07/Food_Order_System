@@ -1,0 +1,70 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+}
+<form method="post">
+    <label><h1>Order Master wise Receipt Report</h1></label><br />
+
+    <select name="Order_id">
+        @{
+            if (ViewData["OMlist"] != null)
+            {
+                List<Order_Master> l1 = ViewData["OMlist"] as List<Order_Master>;
+                foreach (Order_Master om in l1)
+                {
+                    <option value=@om.Order_id>
+                        @om.cust_id
+                    </option>
+                }
+            }
+        }
+
+    </select>
+
+
+    <input class="btn btn-dark" name="btn" type="submit" value="Show" />
+    <br />
+    <h1>@ViewData["msg"]</h1>
+
+</form>
+
+@{
+    List<dynamic> dlist = null;
+    dlist = (List<dynamic>)ViewData["Rlist"];
+    if (dlist != null)
+    {
+        <table class="table">
+
+            <tr>
+               
+                <th>Receipt ID</th>
+                <th>Order ID</th>
+                <th>Receipt Date</th>
+                <th>Cart Amount</th>
+
+            </tr>
+            @{
+                foreach (var x in dlist)
+                {
+                    <tr>
+
+                        <td>@x.rec_id</td>
+                        <td>@x.cust_id</td>
+                        <td>@x.rec_date</td>
+                        <td>@x.cart_amt</td>
+
+                    </tr>
+                }
+
+            }
+
+
+        </table>
+    }
+}
+
+
+
+

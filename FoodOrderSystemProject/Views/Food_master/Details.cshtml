@@ -1,0 +1,66 @@
+﻿@model FoodOrderSystemProject.Models.Food_master
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Food_master</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.food_id)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.food_id)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.cat_id)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.cat_id)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.food_nm)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.food_nm)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.food_type)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.food_type)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.rate)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.rate)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.qty)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.qty)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.ingredients)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.ingredients)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.photo)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.photo)
+        </dd>
+    </dl>
+</div>
+<div>
+    @Html.ActionLink("Edit", "Edit", new { /* id = Model.PrimaryKey */ }) |
+    <a asp-action="Index">Back to List</a>
+</div>

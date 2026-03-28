@@ -1,0 +1,86 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+}
+@model List<Food_master>
+
+<h1>Your Cart</h1>
+
+@if (Model.Count == 0)
+{
+    <p>Your cart is empty.</p>
+}
+else
+{
+        
+    <table class="table table-striped table-bordered table-hover">
+        
+        <thead>
+            <tr>
+                <th>Food Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.food_nm</td>
+                    <td>@item.rate</td>
+                    <td>@item.qty</td>
+                    <td>@(item.qty * item.rate)</td>
+                </tr>
+            }
+        </tbody>
+    </table>   
+
+    <p><strong>Total: </strong>@Model.Sum(item => item.qty * item.rate)</p>
+    
+   <div class="button-group">
+    <form method="post" action="@Url.Action("ClearCart", "Search")">
+        <button type="submit" class="btn btn-danger">Clear Cart</button>
+    </form>
+
+    <form method="post" action="@Url.Action("Checkout", "Search")">
+         <input type="submit" value="Checkout" />
+     </form>
+    </div>
+    <br />
+ 
+    <div>
+        <a href="@Url.Action("SearchView", "Search")">Back to Search</a>
+    </div>
+}
+
+<style>
+    .button-group {
+        display: flex;
+        gap: 10px;
+    }
+
+    table {
+        width: 100%; 
+        margin-bottom: 20px; 
+    }
+
+        table th, table td {
+            padding: 12px; 
+            text-align: center; 
+        }
+
+        table thead {
+            background-color: #f8f9fa; 
+        }
+
+        table tbody tr:nth-child(even) {
+            background-color: #f2f2f2; 
+        }
+
+        table tbody tr:hover {
+            background-color: #e9ecef; 
+        }
+</style>

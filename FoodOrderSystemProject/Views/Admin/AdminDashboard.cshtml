@@ -1,0 +1,26 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Layout";
+}
+
+<h1 style="text-align:center">ADMIN DASHBOARD</h1>
+<body>
+<table class="table" style="text-align:center">
+    <tr>
+        <th>MANAGE</th>
+        <th>LIST REPORT</th>
+        <th>DYNAMIC REPORT</th>        
+    </tr>
+    <tr>
+        <td><a asp-controller="Food_cat" asp-action="Index">Food Category</a></td>
+        <td><a asp-controller="ListReport" asp-action="Food_catListView">Food Category List</a></td>
+        <td><a asp-controller="DynamicReport" asp-action="Food_catwiseFood_master">Category wise Food Master Dynamic Report</a></td>
+    </tr>
+    <tr>
+        <td><a asp-controller="Food_master" asp-action="Index">Food Master</a></td>
+        <td><a asp-controller="ListReport" asp-action="Food_masterListView">Food Master List</a></td>
+    </tr>    
+</table>
+</body>

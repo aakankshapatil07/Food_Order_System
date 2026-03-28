@@ -1,0 +1,74 @@
+﻿@model FoodOrderSystemProject.Models.Food_master
+
+@{
+    Layout = "_Layout";
+
+    ViewData["Title"] = "Food Details";
+}
+
+<h1>@Model.food_nm</h1>
+
+<div class="food-details-container" style="margin-top:60px;">
+    <div class="food-image">
+        <img src="@Url.Content("~/Uploads/" + Model.photo)" alt="@Model.food_nm" style="width: 200px; height: 200px;" />
+    </div>
+
+    <div style="margin-left:100px;">
+    <p><strong>Type:</strong> @Model.food_type</p>
+    <p><strong>Rate:</strong> @Model.rate</p>
+    <p><strong>Ingredients:</strong> @Model.ingredients</p>
+
+        <form id="addToCartForm" method="post" action="@Url.Action("AddToCart", "Search")">
+            <input type="hidden" name="food_id" value="@Model.food_id" />
+
+            <p>
+                <strong>Select Quantity:</strong>
+                <select id="quantity" name="quantity">
+                    @for (int i = 1; i <= 10; i++)
+                    {
+                        <option value="@i">@i</option>
+                    }
+                </select>
+            </p>
+
+            <button type="submit">ADD TO CART</button>
+        </form>
+
+        <br />
+        <button type="button" onclick="openCart()">View Cart</button>
+
+        <script type="text/javascript">
+            function openCart() {
+                window.open('@Url.Action("ViewCart", "Search")', '_blank', 'width=800,height=600');
+            }
+        </script>
+    </div>
+</div>
+<br /></br>
+
+<div>
+    <a href="@Url.Action("SearchView", "Search")">Back to Search</a>
+</div>
+
+
+   <style>
+    .food-details-container {
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+    }
+
+    .food-image img {
+    max-width: 320px;
+    width: 100%;
+    height: 100%;
+    }
+
+    .food-info {
+    max-width: 500px; 
+    }
+
+    h2 {
+    margin-top: 0;   
+    }
+   </style >
